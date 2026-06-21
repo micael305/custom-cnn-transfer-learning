@@ -1,0 +1,15 @@
+# Ignorar datasets locales
+data/
+*.zip
+*.tar.gz
+
+# Ignorar checkpoints y pesos pesados de Keras/TensorFlow
+weights/
+*.h5
+*.keras
+*.ckpt
+
+# Archivos del sistema o entorno de Python
+.ipynb_checkpoints/
+__pycache__/
+.env
